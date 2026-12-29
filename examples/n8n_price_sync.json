@@ -1,0 +1,17 @@
+{
+  "description": "FeedCRM REST API v1 — Bulk price update (pushToAvitoApi: true updates price without overwriting photos or descriptions)",
+  "method": "POST",
+  "url": "https://feedcrm.ru/api/v1/ads/prices",
+  "headers": {
+    "Authorization": "Bearer fc_live_YOUR_API_KEY",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "accountId": "YOUR_AVITO_ACCOUNT_ID",
+    "pushToAvitoApi": true,
+    "items": [
+      { "adId": "4000123456", "price": 24990 },
+      { "adId": "4000123457", "price": 31500 }
+    ]
+  }
+}

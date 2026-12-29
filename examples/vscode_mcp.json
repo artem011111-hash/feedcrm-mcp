@@ -1,0 +1,19 @@
+{
+  "servers": {
+    "feedcrm": {
+      "type": "http",
+      "url": "https://feedcrm.ru/mcp",
+      "headers": {
+        "Authorization": "Bearer ${input:feedcrm-api-key}"
+      }
+    }
+  },
+  "inputs": [
+    {
+      "id": "feedcrm-api-key",
+      "type": "promptString",
+      "description": "FeedCRM API key (fc_live_...)",
+      "password": true
+    }
+  ]
+}

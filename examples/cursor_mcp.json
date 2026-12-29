@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "feedcrm": {
+      "type": "http",
+      "url": "https://feedcrm.ru/mcp",
+      "headers": {
+        "Authorization": "Bearer fc_live_YOUR_API_KEY"
+      }
+    }
+  }
+}

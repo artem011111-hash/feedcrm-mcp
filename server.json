@@ -1,0 +1,43 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.artem011111-hash/feedcrm-mcp",
+  "title": "FeedCRM — Avito & CRM MCP Server",
+  "description": "Connect Claude, Cursor & n8n to Avito ads, prices, delivery orders, autobidder and CRM deals.",
+  "version": "1.0.0",
+  "websiteUrl": "https://feedcrm.ru/developers",
+  "repository": {
+    "url": "https://github.com/artem011111-hash/feedcrm-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://feedcrm.ru/img/logo-64.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "64x64"
+      ]
+    },
+    {
+      "src": "https://feedcrm.ru/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://feedcrm.ru/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "FeedCRM API key header: Bearer fc_live_... (create in Settings -> API & MCP at https://feedcrm.ru)",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "feedcrm": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://feedcrm.ru/mcp",
+        "--header",
+        "Authorization: Bearer ${FEEDCRM_API_KEY}"
+      ],
+      "env": {
+        "FEEDCRM_API_KEY": "fc_live_YOUR_API_KEY"
+      }
+    }
+  }
+}
